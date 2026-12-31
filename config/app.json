@@ -1,6 +1,16 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Sabet",
+  "packageName": "com.web2apk.sabet05ke",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "location",
+    "file_manager",
+    "bluetooth",
+    "vibrate",
+    "wake_lock"
+  ]
 }
